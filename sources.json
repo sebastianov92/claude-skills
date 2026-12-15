@@ -6,7 +6,7 @@
       "ref": "main",
       "path": "plugins/astryx/skills/astryx",
       "license": "MIT",
-      "commit": "ce0c1122284952d6ff8e8f016b9184fe42bdf9cc"
+      "commit": "983fec7c908aaf12a34b1d24b27ef4942bdfeb17"
     },
     {
       "name": "bama",
