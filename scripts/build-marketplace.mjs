@@ -53,7 +53,7 @@ const plugins = readdirSync(skillsDir, { withFileTypes: true })
 const marketplace = {
   name: existing.name ?? "sebastian-skills",
   owner: existing.owner ?? { name: "sebastianov92" },
-  metadata: existing.metadata ?? { description: "Sebastian's curated Claude Code skills" },
+  metadata: existing.metadata ?? { description: "Curated collection of Claude Code skills by various authors" },
   plugins,
 };
 writeFileSync(out, JSON.stringify(marketplace, null, 2) + "\n");

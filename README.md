@@ -1,6 +1,10 @@
 # claude-skills
 
-Sebastian's personal Claude Code skills marketplace. Every folder in `skills/` is one skill (`SKILL.md` + its files) and is published as its own plugin, so you can install them one by one.
+A curated collection of Claude Code skills from various authors, gathered in one marketplace for easy install.
+
+**These skills are not mine.** Each one belongs to its original author and keeps its original license. See [SOURCES.md](SOURCES.md) for where every skill comes from. If you are an author and want a skill removed or credited differently, open an issue.
+
+Every folder in `skills/` is one skill (`SKILL.md` + its files) and is published as its own plugin, so you can install them one by one.
 
 ## Install
 
@@ -30,6 +34,6 @@ npx skills add sebastianov92/claude-skills
 2. Run `node scripts/build-marketplace.mjs` to regenerate `.claude-plugin/marketplace.json`.
 3. Commit and push. Then in Claude Code: `/plugin marketplace update sebastian-skills`.
 
-## Skills
+## Skills and credits
 
-See [SOURCES.md](SOURCES.md).
+See [SOURCES.md](SOURCES.md): skill, original repo, author and license.
