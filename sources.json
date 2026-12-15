@@ -25,6 +25,14 @@
       "commit": "3b8b3e8ade2353f99579bca1de32456af17eeafd"
     },
     {
+      "name": "find-skills",
+      "repo": "vercel-labs/skills",
+      "ref": "main",
+      "path": "skills/find-skills",
+      "license": "MIT",
+      "commit": "589a5553fa12fdb489a2b551c3a289f4db7ad4c4"
+    },
+    {
       "name": "hallmark",
       "repo": "nutlope/hallmark",
       "ref": "main",

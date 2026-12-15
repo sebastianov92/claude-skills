@@ -35,6 +35,15 @@
       ]
     },
     {
+      "name": "find-skills",
+      "description": "Helps users discover and install agent skills. Use when the user asks to find or install a skill, or asks whether one exists for a task. Skip ordinary how-to questions that need no new capability.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/find-skills"
+      ]
+    },
+    {
       "name": "hallmark",
       "description": "Design skill for websites and new pages that look designed, not generated. Use when the user asks to build or design something new, or names Hallmark. Never use it on an existing design unless the user names Hallmark, as in `/hallmark redesign <path>`.",
       "source": "./",
