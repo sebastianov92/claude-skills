@@ -35,6 +35,15 @@
       ]
     },
     {
+      "name": "hallmark",
+      "description": "Design skill for websites and new pages that look designed, not generated. Use when the user asks to build or design something new, or names Hallmark. Never use it on an existing design unless the user names Hallmark, as in `/hallmark redesign <path>`.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/hallmark"
+      ]
+    },
+    {
       "name": "minecraft-shorts",
       "description": "Write ~30-60 s Minecraft short scripts (narration EN + ID, fact check, in-game test list, footage prep) with three proven formulas - \"What happens if...?\" rule-collision test, Formula C \"How you built X\" evolution ladder (ends \"Congratulations, you have built a ___\"), and the \"How to stop X\" defense cascade. Script-only by default (the user records and voices); optional in-game mode where Claude records the footage itself (bot + ServerReplay + Flashback). Use when the user asks for a Minecraft short/idea/script, \"formula minecraft\", \"what happens if minecraft\", \"formula trident\", \"formula C minecraft\", \"how you invented minecraft\", \"minecraft ladder\", \"how to stop X minecraft\", or asks Claude to make the in-game footage (\"mode in-game\", \"render pakai flashback\").",
       "source": "./",
@@ -50,6 +59,15 @@
       "strict": false,
       "skills": [
         "./skills/minecraft-story"
+      ]
+    },
+    {
+      "name": "unslop",
+      "description": "Turns vibecoded, AI-looking UI into a designed interface with its own character. Finds a direction from the product itself, then fixes spacing, color, icons, copy, type, layout, details, visuals and motion in that order, and can generate a real hero visual with an image tool when one is available. Use when the user asks to unslop, polish, clean up or redesign a screen so it stops looking AI-generated, or when a UI shows the usual tells like purple gradients, glows, gradient text, emoji labels, \"New ✨\" badges, glossy blobs, uppercase tracked labels, pulsing elements or uneven spacing. Works on React, Tailwind, HTML and CSS, for dashboards, apps and landing pages.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/unslop"
       ]
     }
   ]

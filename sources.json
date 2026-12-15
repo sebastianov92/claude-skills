@@ -25,6 +25,14 @@
       "commit": "3b8b3e8ade2353f99579bca1de32456af17eeafd"
     },
     {
+      "name": "hallmark",
+      "repo": "nutlope/hallmark",
+      "ref": "main",
+      "path": "skills/hallmark",
+      "license": "MIT",
+      "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92"
+    },
+    {
       "name": "minecraft-shorts",
       "repo": "fahniazz/claude-shorts-skills",
       "ref": "main",
@@ -39,6 +47,14 @@
       "path": "skills/minecraft-story",
       "license": "MIT",
       "commit": "3b8b3e8ade2353f99579bca1de32456af17eeafd"
+    },
+    {
+      "name": "unslop",
+      "repo": "heydamir/unslop",
+      "ref": "main",
+      "path": "skills/unslop",
+      "license": "CC",
+      "commit": "896748a3220f50b16070b065941d9abba9e9b4f3"
     }
   ]
 }
