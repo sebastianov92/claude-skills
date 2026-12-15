@@ -17,7 +17,6 @@ Or add the whole marketplace first:
 /plugin install <skill-name>@sebastian-skills
 ```
 
-The repo is private: Claude Code clones it with your GitHub login (`gh auth login` as sebastianov92).
 
 It also works with the [skills CLI](https://github.com/vercel-labs/skills):
 
