@@ -9,6 +9,16 @@
       "commit": "ce0c1122284952d6ff8e8f016b9184fe42bdf9cc"
     },
     {
+      "name": "bama",
+      "repo": "daveebbelaar/bama",
+      "ref": "main",
+      "path": "skills",
+      "bundle": true,
+      "description": "BAMA (Build Any Mac App): 21 skills that take a native Swift/SwiftUI macOS app from idea to your Dock, without the Xcode GUI",
+      "license": "MIT",
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f"
+    },
+    {
       "name": "captions",
       "repo": "fahniazz/claude-shorts-skills",
       "ref": "main",

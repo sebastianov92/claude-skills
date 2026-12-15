@@ -17,6 +17,35 @@
       ]
     },
     {
+      "name": "bama",
+      "description": "BAMA (Build Any Mac App): 21 skills that take a native Swift/SwiftUI macOS app from idea to your Dock, without the Xcode GUI",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./bundles/bama/code/agent-cli",
+        "./bundles/bama/code/improve-architecture",
+        "./bundles/bama/code/os-integrations",
+        "./bundles/bama/code/performance",
+        "./bundles/bama/code/swift-swiftui",
+        "./bundles/bama/design/app-icon",
+        "./bundles/bama/design/design-from-app",
+        "./bundles/bama/design/design-kit",
+        "./bundles/bama/design/design-system",
+        "./bundles/bama/design/layout-grid",
+        "./bundles/bama/design/mac-design",
+        "./bundles/bama/design/ux-design",
+        "./bundles/bama/plan/clone",
+        "./bundles/bama/plan/research",
+        "./bundles/bama/plan/user-stories",
+        "./bundles/bama/ship/build-and-verify",
+        "./bundles/bama/ship/improve-loop",
+        "./bundles/bama/ship/test-mac-app",
+        "./bundles/bama/start/app-brief",
+        "./bundles/bama/start/bama",
+        "./bundles/bama/start/new-mac-app"
+      ]
+    },
+    {
       "name": "captions",
       "description": "Make word-synced captions for a short as a SEPARATE green-screen clip (plus optional ProRes 4444 alpha) for After Effects - white uppercase text, black outline, hard drop shadow, 2-3 words at a time, centred low on the frame, kept clear of the YouTube Shorts UI, timed to the narration voice. Use when the user asks for captions, subtitles, \"caption greenscreen\", \"teks ikut suara\", or \"captions skill\" for any short.",
       "source": "./",

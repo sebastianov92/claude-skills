@@ -50,6 +50,32 @@ const plugins = readdirSync(skillsDir, { withFileTypes: true })
     return entry;
   });
 
+// Bundles: folders of skills that reference each other, one plugin each.
+const bundlesDir = join(root, "bundles");
+const sources = existsSync(join(root, "sources.json")) ? JSON.parse(readFileSync(join(root, "sources.json"), "utf8")).skills : [];
+const findSkills = (dir, rel) =>
+  existsSync(join(dir, "SKILL.md"))
+    ? [rel]
+    : readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory()).flatMap((d) => findSkills(join(dir, d.name), `${rel}/${d.name}`));
+if (existsSync(bundlesDir)) {
+  for (const d of readdirSync(bundlesDir, { withFileTypes: true }).filter((d) => d.isDirectory())) {
+    const src = sources.find((e) => e.name === d.name) ?? {};
+    const prev = extra[d.name] ?? {};
+    const entry = {
+      name: d.name,
+      description: src.description || prev.description || `${d.name} skill bundle`,
+      source: "./",
+      strict: false,
+      skills: findSkills(join(bundlesDir, d.name), `./bundles/${d.name}`).sort(),
+    };
+    for (const k of ["version", "author", "homepage", "repository", "license", "category", "keywords", "tags"]) {
+      if (prev[k] !== undefined) entry[k] = prev[k];
+    }
+    plugins.push(entry);
+  }
+  plugins.sort((x, y) => x.name.localeCompare(y.name));
+}
+
 const marketplace = {
   name: existing.name ?? "sebastian-skills",
   owner: existing.owner ?? { name: "sebastianov92" },
@@ -57,4 +83,4 @@ const marketplace = {
   plugins,
 };
 writeFileSync(out, JSON.stringify(marketplace, null, 2) + "\n");
-console.log(`marketplace.json: ${plugins.length} skill plugin(s)`);
+console.log(`marketplace.json: ${plugins.length} plugin(s)`);

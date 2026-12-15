@@ -1,7 +1,9 @@
 #!/usr/bin/env node
 // Keeps skills/ in sync with their original repos, as listed in sources.json.
 //
-//   node scripts/sync-skills.mjs add <github-url> [--name <skill-name>]
+//   node scripts/sync-skills.mjs add <github-url> [--name <skill-name>] [--bundle "<description>"]
+//     --bundle copies a whole folder of skills that link to each other into
+//     bundles/<name>/, published as ONE plugin holding all of them.
 //   node scripts/sync-skills.mjs remove <skill-name>
 //   node scripts/sync-skills.mjs sync            (re-download every skill)
 //
@@ -18,6 +20,13 @@ import { fileURLToPath } from "node:url";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const sourcesFile = join(root, "sources.json");
 const skillsDir = join(root, "skills");
+const bundlesDir = join(root, "bundles");
+
+function hasSkill(dir) {
+  if (!existsSync(dir)) return false;
+  if (existsSync(join(dir, "SKILL.md"))) return true;
+  return readdirSync(dir, { withFileTypes: true }).some((d) => d.isDirectory() && d.name !== ".git" && hasSkill(join(dir, d.name)));
+}
 
 const load = () => (existsSync(sourcesFile) ? JSON.parse(readFileSync(sourcesFile, "utf8")) : { skills: [] });
 const save = (s) => {
@@ -71,12 +80,12 @@ function fetchAll(entries) {
       const sha = git(["rev-parse", "HEAD"], tmp);
       for (const e of group) {
         const src = join(tmp, e.path);
-        if (!existsSync(join(src, "SKILL.md"))) {
+        if (e.bundle ? !hasSkill(src) : !existsSync(join(src, "SKILL.md"))) {
           console.error(`! ${e.name}: no SKILL.md at ${repo}/${e.path || "(root)"}, kept old copy`);
           e.status = "missing upstream";
           continue;
         }
-        const dest = join(skillsDir, e.name);
+        const dest = join(e.bundle ? bundlesDir : skillsDir, e.name);
         rmSync(dest, { recursive: true, force: true });
         cpSync(src, dest, { recursive: true, filter: (p) => !/(^|\/)\.git(\/|$)/.test(p.slice(tmp.length)) });
         let lic = findLicense(dest);
@@ -143,13 +152,16 @@ if (cmd === "add") {
   const { repo, ref, path } = parseUrl(url);
   const name = (ni >= 0 ? rest[ni + 1] : basename(path || repo.split("/")[1])).toLowerCase().replace(/[^a-z0-9-]+/g, "-");
   if (s.skills.some((e) => e.name === name)) throw new Error(`Skill "${name}" already exists; use --name`);
+  const bi = rest.indexOf("--bundle");
   const entry = { name, repo, ref, path };
-  if (!fetchAll([entry]) && !existsSync(join(skillsDir, name))) process.exit(1);
+  if (bi >= 0) Object.assign(entry, { bundle: true, description: rest[bi + 1] ?? "" });
+  if (!fetchAll([entry]) && !existsSync(join(entry.bundle ? bundlesDir : skillsDir, name))) process.exit(1);
   s.skills.push(entry);
   finish(s);
 } else if (cmd === "remove") {
   s.skills = s.skills.filter((e) => e.name !== rest[0]);
   rmSync(join(skillsDir, rest[0]), { recursive: true, force: true });
+  rmSync(join(bundlesDir, rest[0]), { recursive: true, force: true });
   finish(s);
 } else if (cmd === "sync") {
   const n = fetchAll(s.skills);

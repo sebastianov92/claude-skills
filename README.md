@@ -36,6 +36,14 @@ node scripts/sync-skills.mjs add https://github.com/<owner>/<repo>/tree/main/<pa
 
 This copies the skill folder (and the author's LICENSE), records its origin in `sources.json`, and regenerates `SOURCES.md` and `.claude-plugin/marketplace.json`. Commit and push.
 
+For a repo whose skills link to each other (a suite), copy the whole folder as one plugin:
+
+```
+node scripts/sync-skills.mjs add https://github.com/<owner>/<repo>/tree/main/skills --name <bundle> --bundle "<description>"
+```
+
+It lands in `bundles/<bundle>/` and installs with `/plugin install <bundle>@sebastian-skills`.
+
 Remove one with `node scripts/sync-skills.mjs remove <name>`.
 
 ## Updates
@@ -48,6 +56,7 @@ See [SOURCES.md](SOURCES.md): skill, original repo, author and license.
 
 <!-- skills:start -->
 - **astryx** by [meta](https://github.com/meta/astryx): `/plugin install astryx --marketplace sebastianov92/claude-skills`
+- **bama** by [daveebbelaar](https://github.com/daveebbelaar/bama): `/plugin install bama --marketplace sebastianov92/claude-skills`
 - **captions** by [fahniazz](https://github.com/fahniazz/claude-shorts-skills): `/plugin install captions --marketplace sebastianov92/claude-skills`
 - **cartoon-3d-short** by [fahniazz](https://github.com/fahniazz/claude-shorts-skills): `/plugin install cartoon-3d-short --marketplace sebastianov92/claude-skills`
 - **find-skills** by [vercel-labs](https://github.com/vercel-labs/skills): `/plugin install find-skills --marketplace sebastianov92/claude-skills`
