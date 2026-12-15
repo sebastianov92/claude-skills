@@ -4,6 +4,7 @@ None of these skills were written by the owner of this repo. Each belongs to its
 
 | Skill | Author | Original | License |
 |-------|--------|----------|---------|
+| `astryx` | [meta](https://github.com/meta) | [meta/astryx/plugins/astryx/skills/astryx](https://github.com/meta/astryx/tree/main/plugins/astryx/skills/astryx) | MIT |
 | `captions` | [fahniazz](https://github.com/fahniazz) | [fahniazz/claude-shorts-skills/skills/captions](https://github.com/fahniazz/claude-shorts-skills/tree/main/skills/captions) | MIT |
 | `cartoon-3d-short` | [fahniazz](https://github.com/fahniazz) | [fahniazz/claude-shorts-skills/skills/cartoon-3d-short](https://github.com/fahniazz/claude-shorts-skills/tree/main/skills/cartoon-3d-short) | MIT |
 | `minecraft-shorts` | [fahniazz](https://github.com/fahniazz) | [fahniazz/claude-shorts-skills/skills/minecraft-shorts](https://github.com/fahniazz/claude-shorts-skills/tree/main/skills/minecraft-shorts) | MIT |

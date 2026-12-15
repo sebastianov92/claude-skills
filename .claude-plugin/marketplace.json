@@ -8,6 +8,15 @@
   },
   "plugins": [
     {
+      "name": "astryx",
+      "description": "Astryx, a design system and UI library, is available on this computer through the astryx command; use it when building or changing UI, choosing components, layout, styling or theming, working with a design system, or in any project that depends on @astryxdesign packages or mentions Astryx.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/astryx"
+      ]
+    },
+    {
       "name": "captions",
       "description": "Make word-synced captions for a short as a SEPARATE green-screen clip (plus optional ProRes 4444 alpha) for After Effects - white uppercase text, black outline, hard drop shadow, 2-3 words at a time, centred low on the frame, kept clear of the YouTube Shorts UI, timed to the narration voice. Use when the user asks for captions, subtitles, \"caption greenscreen\", \"teks ikut suara\", or \"captions skill\" for any short.",
       "source": "./",

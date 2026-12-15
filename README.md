@@ -47,6 +47,7 @@ A GitHub Action (`.github/workflows/sync-skills.yml`) runs every Monday, re-down
 See [SOURCES.md](SOURCES.md): skill, original repo, author and license.
 
 <!-- skills:start -->
+- **astryx** by [meta](https://github.com/meta/astryx): `/plugin install astryx --marketplace sebastianov92/claude-skills`
 - **captions** by [fahniazz](https://github.com/fahniazz/claude-shorts-skills): `/plugin install captions --marketplace sebastianov92/claude-skills`
 - **cartoon-3d-short** by [fahniazz](https://github.com/fahniazz/claude-shorts-skills): `/plugin install cartoon-3d-short --marketplace sebastianov92/claude-skills`
 - **minecraft-shorts** by [fahniazz](https://github.com/fahniazz/claude-shorts-skills): `/plugin install minecraft-shorts --marketplace sebastianov92/claude-skills`

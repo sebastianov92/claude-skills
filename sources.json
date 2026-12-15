@@ -1,6 +1,14 @@
 {
   "skills": [
     {
+      "name": "astryx",
+      "repo": "meta/astryx",
+      "ref": "main",
+      "path": "plugins/astryx/skills/astryx",
+      "license": "MIT",
+      "commit": "ce0c1122284952d6ff8e8f016b9184fe42bdf9cc"
+    },
+    {
       "name": "captions",
       "repo": "fahniazz/claude-shorts-skills",
       "ref": "main",
