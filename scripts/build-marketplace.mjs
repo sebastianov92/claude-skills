@@ -76,6 +76,10 @@ if (existsSync(bundlesDir)) {
   plugins.sort((x, y) => x.name.localeCompare(y.name));
 }
 
+// External plugins: entry mirrored from the author's own marketplace.
+for (const e of sources.filter((e) => e.external && e.entry)) plugins.push(e.entry);
+plugins.sort((x, y) => x.name.localeCompare(y.name));
+
 const marketplace = {
   name: existing.name ?? "sebastian-skills",
   owner: existing.owner ?? { name: "sebastianov92" },

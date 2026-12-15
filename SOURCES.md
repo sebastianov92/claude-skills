@@ -15,4 +15,5 @@ None of these skills were written by the owner of this repo. Each belongs to its
 | `minecraft-shorts` | [fahniazz](https://github.com/fahniazz) | [fahniazz/claude-shorts-skills/skills/minecraft-shorts](https://github.com/fahniazz/claude-shorts-skills/tree/main/skills/minecraft-shorts) | MIT |
 | `minecraft-story` | [fahniazz](https://github.com/fahniazz) | [fahniazz/claude-shorts-skills/skills/minecraft-story](https://github.com/fahniazz/claude-shorts-skills/tree/main/skills/minecraft-story) | MIT |
 | `mobile-ios-design` | [wshobson](https://github.com/wshobson) | [wshobson/agents/plugins/ui-design/skills/mobile-ios-design](https://github.com/wshobson/agents/tree/main/plugins/ui-design/skills/mobile-ios-design) | MIT |
+| `rea` | [morluto](https://github.com/morluto) | [morluto/rea](https://github.com/morluto/rea) | MIT (external plugin) |
 | `unslop` | [heydamir](https://github.com/heydamir) | [heydamir/unslop/skills/unslop](https://github.com/heydamir/unslop/tree/main/skills/unslop) | CC-BY-4.0 |

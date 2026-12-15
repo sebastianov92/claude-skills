@@ -91,6 +91,25 @@
       "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
     },
     {
+      "name": "rea",
+      "repo": "morluto/rea",
+      "ref": null,
+      "external": true,
+      "plugin": "rea",
+      "entry": {
+        "name": "rea",
+        "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+        "source": {
+          "source": "npm",
+          "package": "rea-agents",
+          "version": "7.0.0"
+        },
+        "category": "development"
+      },
+      "commit": "36d13bd155e5962a3f768f95f9a2fd798961a338",
+      "license": "MIT"
+    },
+    {
       "name": "unslop",
       "repo": "heydamir/unslop",
       "ref": "main",

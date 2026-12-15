@@ -4,6 +4,10 @@
 //   node scripts/sync-skills.mjs add <github-url> [--name <skill-name>] [--bundle "<description>"]
 //     --bundle copies a whole folder of skills that link to each other into
 //     bundles/<name>/, published as ONE plugin holding all of them.
+//   node scripts/sync-skills.mjs add <github-repo-url> --external [<plugin-name>]
+//     for a full plugin (MCP server, engines...) that its repo already publishes
+//     in its own .claude-plugin/marketplace.json: nothing is copied, our
+//     marketplace points to the author's plugin and sync follows its version.
 //   node scripts/sync-skills.mjs remove <skill-name>
 //   node scripts/sync-skills.mjs sync            (re-download every skill)
 //
@@ -62,6 +66,36 @@ function guessLicense(text) {
 const findLicense = (dir) =>
   existsSync(dir) ? readdirSync(dir).find((f) => /^(LICEN[CS]E|COPYING)(\.(md|txt))?$/i.test(f) && statSync(join(dir, f)).isFile()) : undefined;
 
+// External plugins: read the author's marketplace.json and mirror their entry.
+async function syncExternal(e) {
+  const ref = e.ref ?? "HEAD";
+  const sha = git(["ls-remote", `https://github.com/${e.repo}.git`, ref]).split(/\s/)[0];
+  const res = await fetch(`https://raw.githubusercontent.com/${e.repo}/${sha}/.claude-plugin/marketplace.json`);
+  if (!res.ok) throw new Error(`${e.repo}: no .claude-plugin/marketplace.json (${res.status})`);
+  const theirs = JSON.parse(await res.text());
+  const p = (theirs.plugins ?? []).find((x) => x.name === (e.plugin ?? e.name));
+  if (!p) throw new Error(`${e.repo}: no plugin named ${e.plugin ?? e.name}`);
+  let source = p.source;
+  if (typeof source === "string") {
+    // relative path inside their repo
+    const sub = source.replace(/^\.\/?/, "");
+    source = sub ? { source: "git-subdir", url: `https://github.com/${e.repo}.git`, path: sub } : { source: "github", repo: e.repo };
+  }
+  const entry = { ...p, name: e.name, source };
+  const changed = JSON.stringify(entry) !== JSON.stringify(e.entry);
+  e.entry = entry;
+  e.commit = sha;
+  let lic = p.license;
+  if (!lic) {
+    const pj = await fetch(`https://raw.githubusercontent.com/${e.repo}/${sha}/.claude-plugin/plugin.json`).catch(() => null);
+    if (pj?.ok) lic = JSON.parse(await pj.text()).license;
+  }
+  e.license = lic ?? e.license ?? "see repo";
+  const v = typeof source === "object" ? source.version ?? source.ref ?? "" : "";
+  console.log(`✓ ${e.name} → ${e.repo} plugin ${p.name}${v ? ` @ ${v}` : ""} (external)`);
+  return changed ? 1 : 0;
+}
+
 // Clone each repo once (shallow, sparse) and copy the skill folders out.
 function fetchAll(entries) {
   const byRepo = new Map();
@@ -115,7 +149,7 @@ function fetchAll(entries) {
 function writeSourcesMd(s) {
   const rows = s.skills.map((e) => {
     const url = `https://github.com/${e.repo}${e.path ? `/tree/${e.ref}/${e.path}` : ""}`;
-    return `| \`${e.name}\` | [${e.repo.split("/")[0]}](https://github.com/${e.repo.split("/")[0]}) | [${e.repo}${e.path ? `/${e.path}` : ""}](${url}) | ${e.license ?? "?"} |`;
+    return `| \`${e.name}\` | [${e.repo.split("/")[0]}](https://github.com/${e.repo.split("/")[0]}) | [${e.repo}${e.path ? `/${e.path}` : ""}](${url}) | ${e.license ?? "?"}${e.external ? " (external plugin)" : ""} |`;
   });
   writeFileSync(
     join(root, "SOURCES.md"),
@@ -144,6 +178,14 @@ function finish(s) {
   execFileSync(process.execPath, [join(root, "scripts", "build-marketplace.mjs")], { stdio: "inherit" });
 }
 
+async function syncAll(entries) {
+  let n = fetchAll(entries.filter((e) => !e.external));
+  for (const e of entries.filter((e) => e.external)) {
+    try { n += await syncExternal(e); } catch (err) { console.error(`! ${e.name}: ${err.message}, kept old entry`); }
+  }
+  return n;
+}
+
 const [cmd, ...rest] = process.argv.slice(2);
 const s = load();
 if (cmd === "add") {
@@ -152,6 +194,17 @@ if (cmd === "add") {
   const { repo, ref, path } = parseUrl(url);
   const name = (ni >= 0 ? rest[ni + 1] : basename(path || repo.split("/")[1])).toLowerCase().replace(/[^a-z0-9-]+/g, "-");
   if (s.skills.some((e) => e.name === name)) throw new Error(`Skill "${name}" already exists; use --name`);
+  const xi = rest.indexOf("--external");
+  if (xi >= 0) {
+    const pluginName = rest[xi + 1] && !rest[xi + 1].startsWith("--") ? rest[xi + 1] : null;
+    const extName = ni >= 0 ? rest[ni + 1] : pluginName ?? repo.split("/")[1].toLowerCase();
+    if (s.skills.some((e) => e.name === extName)) throw new Error(`"${extName}" already exists`);
+    const entry = { name: extName, repo, ref, external: true, plugin: pluginName ?? extName };
+    await syncExternal(entry);
+    s.skills.push(entry);
+    finish(s);
+    process.exit(0);
+  }
   const bi = rest.indexOf("--bundle");
   const entry = { name, repo, ref, path };
   if (bi >= 0) Object.assign(entry, { bundle: true, description: rest[bi + 1] ?? "" });
@@ -164,7 +217,7 @@ if (cmd === "add") {
   rmSync(join(bundlesDir, rest[0]), { recursive: true, force: true });
   finish(s);
 } else if (cmd === "sync") {
-  const n = fetchAll(s.skills);
+  const n = await syncAll(s.skills);
   finish(s);
   console.log(`${n} skill(s) changed upstream`);
 } else {
