@@ -30,9 +30,17 @@ npx skills add sebastianov92/claude-skills
 
 ## Add a skill
 
-1. Copy the skill folder into `skills/<name>/` (it must contain `SKILL.md` with `name` and `description` frontmatter). Keep the original `LICENSE` and note the source in `SOURCES.md`.
-2. Run `node scripts/build-marketplace.mjs` to regenerate `.claude-plugin/marketplace.json`.
-3. Commit and push. Then in Claude Code: `/plugin marketplace update sebastian-skills`.
+```
+node scripts/sync-skills.mjs add https://github.com/<owner>/<repo>/tree/main/<path-to-skill>
+```
+
+This copies the skill folder (and the author's LICENSE), records its origin in `sources.json`, and regenerates `SOURCES.md` and `.claude-plugin/marketplace.json`. Commit and push.
+
+Remove one with `node scripts/sync-skills.mjs remove <name>`.
+
+## Updates
+
+A GitHub Action (`.github/workflows/sync-skills.yml`) runs every Monday, re-downloads every skill from its original repo, and commits any changes. Run it by hand from the Actions tab, or locally with `node scripts/sync-skills.mjs sync`. To get the new versions in Claude Code: `/plugin marketplace update sebastian-skills`.
 
 ## Skills and credits
 
