@@ -43,6 +43,8 @@ function guessLicense(text) {
   if (/GNU LESSER GENERAL PUBLIC LICENSE/i.test(t)) return "LGPL";
   if (/GNU GENERAL PUBLIC LICENSE/i.test(t)) return "GPL";
   if (/BSD/i.test(t) && /Redistribution and use/i.test(t)) return "BSD";
+  const cc = t.match(/Attribution(-NonCommercial)?(-ShareAlike)?(-NoDerivatives)? (\d\.\d) International/i);
+  if (cc) return `CC-BY${cc[1] ? "-NC" : ""}${cc[2] ? "-SA" : ""}${cc[3] ? "-ND" : ""}-${cc[4]}`;
   if (/Creative Commons/i.test(t)) return "CC";
   if (/This is free and unencumbered software/i.test(t)) return "Unlicense";
   return "see LICENSE";

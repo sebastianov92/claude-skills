@@ -10,4 +10,4 @@ None of these skills were written by the owner of this repo. Each belongs to its
 | `hallmark` | [nutlope](https://github.com/nutlope) | [nutlope/hallmark/skills/hallmark](https://github.com/nutlope/hallmark/tree/main/skills/hallmark) | MIT |
 | `minecraft-shorts` | [fahniazz](https://github.com/fahniazz) | [fahniazz/claude-shorts-skills/skills/minecraft-shorts](https://github.com/fahniazz/claude-shorts-skills/tree/main/skills/minecraft-shorts) | MIT |
 | `minecraft-story` | [fahniazz](https://github.com/fahniazz) | [fahniazz/claude-shorts-skills/skills/minecraft-story](https://github.com/fahniazz/claude-shorts-skills/tree/main/skills/minecraft-story) | MIT |
-| `unslop` | [heydamir](https://github.com/heydamir) | [heydamir/unslop/skills/unslop](https://github.com/heydamir/unslop/tree/main/skills/unslop) | CC |
+| `unslop` | [heydamir](https://github.com/heydamir) | [heydamir/unslop/skills/unslop](https://github.com/heydamir/unslop/tree/main/skills/unslop) | CC-BY-4.0 |
