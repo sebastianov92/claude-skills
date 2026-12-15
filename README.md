@@ -52,7 +52,10 @@ See [SOURCES.md](SOURCES.md): skill, original repo, author and license.
 - **cartoon-3d-short** by [fahniazz](https://github.com/fahniazz/claude-shorts-skills): `/plugin install cartoon-3d-short --marketplace sebastianov92/claude-skills`
 - **find-skills** by [vercel-labs](https://github.com/vercel-labs/skills): `/plugin install find-skills --marketplace sebastianov92/claude-skills`
 - **hallmark** by [nutlope](https://github.com/nutlope/hallmark): `/plugin install hallmark --marketplace sebastianov92/claude-skills`
+- **ios-hig-design** by [wondelai](https://github.com/wondelai/skills): `/plugin install ios-hig-design --marketplace sebastianov92/claude-skills`
+- **liquid-glass-design** by [affaan-m](https://github.com/affaan-m/ECC): `/plugin install liquid-glass-design --marketplace sebastianov92/claude-skills`
 - **minecraft-shorts** by [fahniazz](https://github.com/fahniazz/claude-shorts-skills): `/plugin install minecraft-shorts --marketplace sebastianov92/claude-skills`
 - **minecraft-story** by [fahniazz](https://github.com/fahniazz/claude-shorts-skills): `/plugin install minecraft-story --marketplace sebastianov92/claude-skills`
+- **mobile-ios-design** by [wshobson](https://github.com/wshobson/agents): `/plugin install mobile-ios-design --marketplace sebastianov92/claude-skills`
 - **unslop** by [heydamir](https://github.com/heydamir/unslop): `/plugin install unslop --marketplace sebastianov92/claude-skills`
 <!-- skills:end -->

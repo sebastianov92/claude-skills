@@ -9,6 +9,9 @@ None of these skills were written by the owner of this repo. Each belongs to its
 | `cartoon-3d-short` | [fahniazz](https://github.com/fahniazz) | [fahniazz/claude-shorts-skills/skills/cartoon-3d-short](https://github.com/fahniazz/claude-shorts-skills/tree/main/skills/cartoon-3d-short) | MIT |
 | `find-skills` | [vercel-labs](https://github.com/vercel-labs) | [vercel-labs/skills/skills/find-skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | MIT |
 | `hallmark` | [nutlope](https://github.com/nutlope) | [nutlope/hallmark/skills/hallmark](https://github.com/nutlope/hallmark/tree/main/skills/hallmark) | MIT |
+| `ios-hig-design` | [wondelai](https://github.com/wondelai) | [wondelai/skills/plugins/ux-design/skills/ios-hig-design](https://github.com/wondelai/skills/tree/main/plugins/ux-design/skills/ios-hig-design) | MIT |
+| `liquid-glass-design` | [affaan-m](https://github.com/affaan-m) | [affaan-m/ECC/skills/liquid-glass-design](https://github.com/affaan-m/ECC/tree/main/skills/liquid-glass-design) | MIT |
 | `minecraft-shorts` | [fahniazz](https://github.com/fahniazz) | [fahniazz/claude-shorts-skills/skills/minecraft-shorts](https://github.com/fahniazz/claude-shorts-skills/tree/main/skills/minecraft-shorts) | MIT |
 | `minecraft-story` | [fahniazz](https://github.com/fahniazz) | [fahniazz/claude-shorts-skills/skills/minecraft-story](https://github.com/fahniazz/claude-shorts-skills/tree/main/skills/minecraft-story) | MIT |
+| `mobile-ios-design` | [wshobson](https://github.com/wshobson) | [wshobson/agents/plugins/ui-design/skills/mobile-ios-design](https://github.com/wshobson/agents/tree/main/plugins/ui-design/skills/mobile-ios-design) | MIT |
 | `unslop` | [heydamir](https://github.com/heydamir) | [heydamir/unslop/skills/unslop](https://github.com/heydamir/unslop/tree/main/skills/unslop) | CC-BY-4.0 |

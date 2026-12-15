@@ -41,6 +41,22 @@
       "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92"
     },
     {
+      "name": "ios-hig-design",
+      "repo": "wondelai/skills",
+      "ref": "main",
+      "path": "plugins/ux-design/skills/ios-hig-design",
+      "license": "MIT",
+      "commit": "436074a61568d7805e94607bdedec4a73784a6da"
+    },
+    {
+      "name": "liquid-glass-design",
+      "repo": "affaan-m/ECC",
+      "ref": "main",
+      "path": "skills/liquid-glass-design",
+      "license": "MIT",
+      "commit": "98f77d1ca4f7c0a4bbfa6272f980d4cedf9804c5"
+    },
+    {
       "name": "minecraft-shorts",
       "repo": "fahniazz/claude-shorts-skills",
       "ref": "main",
@@ -55,6 +71,14 @@
       "path": "skills/minecraft-story",
       "license": "MIT",
       "commit": "3b8b3e8ade2353f99579bca1de32456af17eeafd"
+    },
+    {
+      "name": "mobile-ios-design",
+      "repo": "wshobson/agents",
+      "ref": "main",
+      "path": "plugins/ui-design/skills/mobile-ios-design",
+      "license": "MIT",
+      "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
     },
     {
       "name": "unslop",
