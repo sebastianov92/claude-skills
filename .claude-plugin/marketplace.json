@@ -1,0 +1,10 @@
+{
+  "name": "sebastian-skills",
+  "owner": {
+    "name": "sebastianov92"
+  },
+  "metadata": {
+    "description": "Sebastian's curated Claude Code skills"
+  },
+  "plugins": []
+}
