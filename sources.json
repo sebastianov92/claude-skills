@@ -1,3 +1,36 @@
 {
-  "skills": []
+  "skills": [
+    {
+      "name": "captions",
+      "repo": "fahniazz/claude-shorts-skills",
+      "ref": "main",
+      "path": "skills/captions",
+      "license": "MIT",
+      "commit": "3b8b3e8ade2353f99579bca1de32456af17eeafd"
+    },
+    {
+      "name": "cartoon-3d-short",
+      "repo": "fahniazz/claude-shorts-skills",
+      "ref": "main",
+      "path": "skills/cartoon-3d-short",
+      "license": "MIT",
+      "commit": "3b8b3e8ade2353f99579bca1de32456af17eeafd"
+    },
+    {
+      "name": "minecraft-shorts",
+      "repo": "fahniazz/claude-shorts-skills",
+      "ref": "main",
+      "path": "skills/minecraft-shorts",
+      "license": "MIT",
+      "commit": "3b8b3e8ade2353f99579bca1de32456af17eeafd"
+    },
+    {
+      "name": "minecraft-story",
+      "repo": "fahniazz/claude-shorts-skills",
+      "ref": "main",
+      "path": "skills/minecraft-story",
+      "license": "MIT",
+      "commit": "3b8b3e8ade2353f99579bca1de32456af17eeafd"
+    }
+  ]
 }

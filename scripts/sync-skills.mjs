@@ -119,9 +119,17 @@ ${rows.join("\n")}
   );
 }
 
+function writeReadmeList(s) {
+  const p = join(root, "README.md");
+  const lines = s.skills.map((e) => `- **${e.name}** by [${e.repo.split("/")[0]}](https://github.com/${e.repo}): \`/plugin install ${e.name} --marketplace sebastianov92/claude-skills\``);
+  const text = readFileSync(p, "utf8").replace(/<!-- skills:start -->[\s\S]*<!-- skills:end -->/, `<!-- skills:start -->\n${lines.join("\n")}\n<!-- skills:end -->`);
+  writeFileSync(p, text);
+}
+
 function finish(s) {
   save(s);
   writeSourcesMd(s);
+  writeReadmeList(s);
   execFileSync(process.execPath, [join(root, "scripts", "build-marketplace.mjs")], { stdio: "inherit" });
 }
 
