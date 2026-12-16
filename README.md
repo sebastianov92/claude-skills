@@ -55,6 +55,7 @@ A GitHub Action (`.github/workflows/sync-skills.yml`) runs every Monday, re-down
 See [SOURCES.md](SOURCES.md): skill, original repo, author and license.
 
 <!-- skills:start -->
+- **antialgorithm** by [mankidev](https://github.com/mankidev/antialgorithm): `/plugin install antialgorithm --marketplace sebastianov92/claude-skills`
 - **astryx** by [meta](https://github.com/meta/astryx): `/plugin install astryx --marketplace sebastianov92/claude-skills`
 - **bama** by [daveebbelaar](https://github.com/daveebbelaar/bama): `/plugin install bama --marketplace sebastianov92/claude-skills`
 - **captions** by [fahniazz](https://github.com/fahniazz/claude-shorts-skills): `/plugin install captions --marketplace sebastianov92/claude-skills`

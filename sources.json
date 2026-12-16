@@ -1,6 +1,14 @@
 {
   "skills": [
     {
+      "name": "antialgorithm",
+      "repo": "mankidev/antialgorithm",
+      "ref": "main",
+      "path": "",
+      "license": "MIT",
+      "commit": "8e00a8ef02820454e02553e4af3f2ab597122455"
+    },
+    {
       "name": "astryx",
       "repo": "meta/astryx",
       "ref": "main",

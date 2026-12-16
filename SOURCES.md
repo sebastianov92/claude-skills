@@ -4,6 +4,7 @@ None of these skills were written by the owner of this repo. Each belongs to its
 
 | Skill | Author | Original | License |
 |-------|--------|----------|---------|
+| `antialgorithm` | [mankidev](https://github.com/mankidev) | [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm) | MIT |
 | `astryx` | [meta](https://github.com/meta) | [meta/astryx/plugins/astryx/skills/astryx](https://github.com/meta/astryx/tree/main/plugins/astryx/skills/astryx) | MIT |
 | `bama` | [daveebbelaar](https://github.com/daveebbelaar) | [daveebbelaar/bama/skills](https://github.com/daveebbelaar/bama/tree/main/skills) | MIT |
 | `captions` | [fahniazz](https://github.com/fahniazz) | [fahniazz/claude-shorts-skills/skills/captions](https://github.com/fahniazz/claude-shorts-skills/tree/main/skills/captions) | MIT |
