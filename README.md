@@ -69,4 +69,5 @@ See [SOURCES.md](SOURCES.md): skill, original repo, author and license.
 - **mobile-ios-design** by [wshobson](https://github.com/wshobson/agents): `/plugin install mobile-ios-design --marketplace sebastianov92/claude-skills`
 - **rea** by [morluto](https://github.com/morluto/rea): `/plugin install rea --marketplace sebastianov92/claude-skills`
 - **unslop** by [heydamir](https://github.com/heydamir/unslop): `/plugin install unslop --marketplace sebastianov92/claude-skills`
+- **ux-audit** by [jezweb](https://github.com/jezweb/claude-skills): `/plugin install ux-audit --marketplace sebastianov92/claude-skills`
 <!-- skills:end -->

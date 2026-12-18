@@ -124,6 +124,14 @@
       "path": "skills/unslop",
       "license": "CC-BY-4.0",
       "commit": "896748a3220f50b16070b065941d9abba9e9b4f3"
+    },
+    {
+      "name": "ux-audit",
+      "repo": "jezweb/claude-skills",
+      "ref": "main",
+      "path": "plugins/dev-tools/skills/ux-audit",
+      "license": "MIT",
+      "commit": "1260fa7439b36b18dbf16648ccc7fb44783f6c23"
     }
   ]
 }

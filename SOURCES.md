@@ -18,3 +18,4 @@ None of these skills were written by the owner of this repo. Each belongs to its
 | `mobile-ios-design` | [wshobson](https://github.com/wshobson) | [wshobson/agents/plugins/ui-design/skills/mobile-ios-design](https://github.com/wshobson/agents/tree/main/plugins/ui-design/skills/mobile-ios-design) | MIT |
 | `rea` | [morluto](https://github.com/morluto) | [morluto/rea](https://github.com/morluto/rea) | MIT (external plugin) |
 | `unslop` | [heydamir](https://github.com/heydamir) | [heydamir/unslop/skills/unslop](https://github.com/heydamir/unslop/tree/main/skills/unslop) | CC-BY-4.0 |
+| `ux-audit` | [jezweb](https://github.com/jezweb) | [jezweb/claude-skills/plugins/dev-tools/skills/ux-audit](https://github.com/jezweb/claude-skills/tree/main/plugins/dev-tools/skills/ux-audit) | MIT |
