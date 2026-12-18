@@ -132,6 +132,14 @@
       "path": "plugins/dev-tools/skills/ux-audit",
       "license": "MIT",
       "commit": "1260fa7439b36b18dbf16648ccc7fb44783f6c23"
+    },
+    {
+      "name": "web-design-reviewer",
+      "repo": "github/awesome-copilot",
+      "ref": "main",
+      "path": "skills/web-design-reviewer",
+      "license": "MIT",
+      "commit": "ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b"
     }
   ]
 }

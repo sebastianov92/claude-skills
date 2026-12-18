@@ -19,3 +19,4 @@ None of these skills were written by the owner of this repo. Each belongs to its
 | `rea` | [morluto](https://github.com/morluto) | [morluto/rea](https://github.com/morluto/rea) | MIT (external plugin) |
 | `unslop` | [heydamir](https://github.com/heydamir) | [heydamir/unslop/skills/unslop](https://github.com/heydamir/unslop/tree/main/skills/unslop) | CC-BY-4.0 |
 | `ux-audit` | [jezweb](https://github.com/jezweb) | [jezweb/claude-skills/plugins/dev-tools/skills/ux-audit](https://github.com/jezweb/claude-skills/tree/main/plugins/dev-tools/skills/ux-audit) | MIT |
+| `web-design-reviewer` | [github](https://github.com/github) | [github/awesome-copilot/skills/web-design-reviewer](https://github.com/github/awesome-copilot/tree/main/skills/web-design-reviewer) | MIT |
