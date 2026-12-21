@@ -60,6 +60,16 @@ uv pip install -r scripts/pyproject.toml --extra cairo
 
 `cairosvg` also needs the cairo system library, see [CairoSVG](https://github.com/Kozea/CairoSVG).
 
+### Only when you ask for it
+
+The skill loads on its own for any creative choice left open. If you want your usual results by default and this skill only on some requests, make it opt-in: replace the `description` line at the top of `SKILL.md` with this one.
+
+```
+description: 'Opt-in. Use only when the user asks for antialgorithm by name, or asks to move away from the safe, average pick in creative work such as ideas, names, story, visual style, posters, layouts or interfaces. Do not load it on your own for ordinary creative requests.'
+```
+
+Then ask for it when you want it, for example: "Design a poster for this, use antialgorithm." Requests that do not ask for it get the agent's usual answer.
+
 ## Scripts
 
 `seed.py` rolls a starting point when the request is thin. A visual seed gives a making method, colors, layout, type, a verb and a scale for the idea, a setting, a region and, half the time, an object. A text seed gives a voice, a way in and a register. An idea seed gives a verb, a constraint, a scale and a pressure. Text and idea seeds also give a setting, a region and an object. It draws from system randomness, so two people sending the same prompt start in different places. It also saves each seed to `~/.local/state/antialgorithm/history.jsonl` (under `$XDG_STATE_HOME` when that is set) and skips values from the last few, so your own seeds don't repeat from one session to the next. Plugin updates leave that file alone. `--keep "axis=value"` holds an axis fixed, which lets you keep a subject and roll only the look.

@@ -6,7 +6,7 @@
       "ref": "main",
       "path": "",
       "license": "MIT",
-      "commit": "8e00a8ef02820454e02553e4af3f2ab597122455"
+      "commit": "c40b60225b07eae3b720c716f393820caae36bd6"
     },
     {
       "name": "astryx",
@@ -14,7 +14,7 @@
       "ref": "main",
       "path": "plugins/astryx/skills/astryx",
       "license": "MIT",
-      "commit": "983fec7c908aaf12a34b1d24b27ef4942bdfeb17"
+      "commit": "30d94f276736c07c5756034f30dbab69054f20a3"
     },
     {
       "name": "bama",
@@ -32,7 +32,7 @@
       "ref": "main",
       "path": "skills/captions",
       "license": "MIT",
-      "commit": "3b8b3e8ade2353f99579bca1de32456af17eeafd"
+      "commit": "e744eb1d06f87517d308531440c524c904ce0b24"
     },
     {
       "name": "cartoon-3d-short",
@@ -40,7 +40,7 @@
       "ref": "main",
       "path": "skills/cartoon-3d-short",
       "license": "MIT",
-      "commit": "3b8b3e8ade2353f99579bca1de32456af17eeafd"
+      "commit": "e744eb1d06f87517d308531440c524c904ce0b24"
     },
     {
       "name": "find-skills",
@@ -48,7 +48,7 @@
       "ref": "main",
       "path": "skills/find-skills",
       "license": "MIT",
-      "commit": "589a5553fa12fdb489a2b551c3a289f4db7ad4c4"
+      "commit": "fbf1a44bbc4ba991ba6efdba08580f82dbbb8c75"
     },
     {
       "name": "hallmark",
@@ -64,7 +64,7 @@
       "ref": "main",
       "path": "plugins/ux-design/skills/ios-hig-design",
       "license": "MIT",
-      "commit": "436074a61568d7805e94607bdedec4a73784a6da"
+      "commit": "a060189f9381540537d899f44761ed08e5e7fa53"
     },
     {
       "name": "liquid-glass-design",
@@ -72,7 +72,7 @@
       "ref": "main",
       "path": "skills/liquid-glass-design",
       "license": "MIT",
-      "commit": "98f77d1ca4f7c0a4bbfa6272f980d4cedf9804c5"
+      "commit": "16726de9670960963ea7e8fac0253f3d23c89a5d"
     },
     {
       "name": "minecraft-shorts",
@@ -80,7 +80,7 @@
       "ref": "main",
       "path": "skills/minecraft-shorts",
       "license": "MIT",
-      "commit": "3b8b3e8ade2353f99579bca1de32456af17eeafd"
+      "commit": "e744eb1d06f87517d308531440c524c904ce0b24"
     },
     {
       "name": "minecraft-story",
@@ -88,7 +88,7 @@
       "ref": "main",
       "path": "skills/minecraft-story",
       "license": "MIT",
-      "commit": "3b8b3e8ade2353f99579bca1de32456af17eeafd"
+      "commit": "e744eb1d06f87517d308531440c524c904ce0b24"
     },
     {
       "name": "mobile-ios-design",
@@ -110,11 +110,11 @@
         "source": {
           "source": "npm",
           "package": "rea-agents",
-          "version": "7.0.0"
+          "version": "7.1.0"
         },
         "category": "development"
       },
-      "commit": "36d13bd155e5962a3f768f95f9a2fd798961a338",
+      "commit": "c3454dfdb720861f8baa34c1b41eb44f1a16f44a",
       "license": "MIT"
     },
     {
@@ -123,7 +123,7 @@
       "ref": "main",
       "path": "skills/unslop",
       "license": "CC-BY-4.0",
-      "commit": "896748a3220f50b16070b065941d9abba9e9b4f3"
+      "commit": "7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd"
     },
     {
       "name": "ux-audit",
@@ -139,7 +139,7 @@
       "ref": "main",
       "path": "skills/web-design-reviewer",
       "license": "MIT",
-      "commit": "ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b"
+      "commit": "ff621dadd3b03a0494ee6cc1ed6a51972288839f"
     }
   ]
 }

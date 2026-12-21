@@ -6,7 +6,8 @@ Flashback renders. Proven 2026-12-04/05 (fx tests, camera showcase).
 
 **Needs the mcbot toolkit, which is NOT in this repo** (Mineflayer bot, a Fabric 1.21.4 server with ServerReplay, a
 client with Flashback + an auto-render mod, and the Python/JS helpers below). `$MCBOT_DIR` = that toolkit's folder.
-Without it, use the script-only mode. Project folder: `stories/minecraft-ingame/<slug>/` in your own project.
+Without it, use the script-only mode, or build one with the map in `docs/mcbot-setup.md`
+(repo root). Project folder: `stories/minecraft-ingame/<slug>/` in your own project.
 Camera: `references/camera-ingame.md`. Critic: agent `mc-script-critic`. Shot plan template:
 `$MCBOT_DIR/ingame/templates/SHOTPLAN.md`.
 
